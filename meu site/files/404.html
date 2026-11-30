@@ -1,0 +1,39 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050a1c">
+  <title>Página não encontrada — StorageOne.dev</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .not-found{position:relative;isolation:isolate;min-height:100svh;overflow:hidden;display:grid;place-items:center;padding:var(--gutter);text-align:center}
+    .not-found:before,.not-found:after{content:"";position:absolute;z-index:-1;pointer-events:none;width:clamp(16rem,32vw,32rem);aspect-ratio:1;border-radius:50%;filter:blur(2px)}
+    .not-found:before{left:-10rem;top:5%;background:radial-gradient(circle,rgba(0,71,247,.3),transparent 68%)}
+    .not-found:after{right:-10rem;bottom:-8%;background:radial-gradient(circle,rgba(250,72,2,.24),transparent 68%)}
+    .nf-content{width:min(100%,55rem)}
+    .nf-code{font-family:var(--d);font-size:clamp(9rem,25vw,20rem);line-height:.78;color:var(--blue);letter-spacing:-.03em}
+    .nf-code span{color:var(--orange)}
+    .nf-title{margin-top:2rem;font-family:var(--d);font-size:clamp(2.5rem,6vw,5rem);line-height:.95;text-transform:uppercase;font-weight:400}
+    .nf-copy{max-width:40ch;margin:1.5rem auto 0;color:var(--muted);font-size:clamp(1rem,1.5vw,1.25rem);line-height:1.65}
+    .nf-link{display:inline-flex;align-items:center;gap:.85rem;margin-top:2.5rem;padding:1rem 1.4rem;border:1px solid var(--line2);border-radius:999px;text-transform:uppercase;letter-spacing:.14em;font-size:.85rem;transition:background 300ms,border-color 300ms,transform 300ms,color 300ms}
+    .nf-link:after{content:"↗";color:var(--orange);font-size:1.1rem}
+    .nf-link:hover{background:rgba(0,71,247,.16);border-color:var(--blue);transform:translateY(-3px);color:var(--fg)}
+    .nf-brand{position:absolute;top:var(--gutter);left:var(--gutter);font-size:.8rem;text-transform:uppercase;letter-spacing:.2em;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <main class="not-found">
+    <a class="nf-brand" href="/">StorageOne.dev</a>
+    <div class="nf-content">
+      <div class="nf-code" aria-label="Erro 404">4<span>0</span>4</div>
+      <h1 class="nf-title">Essa página saiu do ar.</h1>
+      <p class="nf-copy">Não encontramos esse endereço. Talvez o link esteja desatualizado ou a página tenha mudado. Vamos levar você de volta para um caminho conhecido.</p>
+      <a class="nf-link" href="/">Voltar para a página inicial</a>
+    </div>
+  </main>
+</body>
+</html>
