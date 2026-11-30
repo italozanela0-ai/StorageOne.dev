@@ -54,7 +54,7 @@ header.scrolled nav.top{width:min(100%,78rem);padding:.75rem 1.25rem;margin-inli
 @media(min-width:640px){.hrow{flex-direction:row;align-items:flex-start;justify-content:space-between;padding-top:8rem}}
 .roles{font-family:var(--d);text-transform:uppercase;line-height:1.05;letter-spacing:-.01em;font-size:1.75rem;font-weight:400}
 @media(min-width:640px){.roles{font-size:3.25rem}}
-.hdesc{max-width:26rem;font-size:1.0625rem;line-height:1.6;color:var(--muted)}
+.hdesc{max-width:23rem;font-size:.9375rem;line-height:1.55;color:var(--muted)}
 @media(min-width:640px){.hdesc{text-align:right}}
 .fade26{position:absolute;inset-inline:0;bottom:0;z-index:20;height:26vh;background:linear-gradient(to bottom,transparent,var(--bg));pointer-events:none}
 h1.big{position:absolute;inset-inline:0;bottom:0;z-index:10;transform:translateY(6%);display:flex;flex-direction:column;align-items:center;line-height:.78;letter-spacing:-.01em;color:var(--blue);font-size:11rem}
