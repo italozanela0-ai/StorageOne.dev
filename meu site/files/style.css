@@ -272,3 +272,162 @@ footer.ct{padding:var(--section) var(--gutter) 0}
 @media(max-width:480px){.contact-action{padding:1.5rem 1.25rem;margin-top:2.5rem}.contact-copy h3{font-size:clamp(2.5rem,12vw,3.8rem)}.contact-visual{min-height:15rem}.visual-chip{font-size:.55rem}.chip-top{right:0}.chip-bottom{left:0}}
 @media(prefers-reduced-motion:reduce){.visual-glow,.visual-spark{animation:none}}
 .wa-icon svg{width:1.9rem;height:1.9rem;fill:none;stroke:#052316;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+
+/* Logo no header */
+.logo-image{width:3rem;height:2.5rem;object-fit:contain}
+
+/* Logo principal: mais espa?o, cantos arredondados e tons mais s?brios */
+.logo-image{width:4.4rem;height:3.3rem;padding:.28rem;border:1px solid rgba(244,246,251,.16);border-radius:1rem;background:rgba(244,246,251,.94);object-fit:contain;filter:brightness(.82) saturate(.78) contrast(1.06);transition:transform 300ms var(--ease),filter 300ms ease,border-radius 300ms ease}
+.logo:hover .logo-image{transform:scale(1.04);filter:brightness(.72) saturate(.72) contrast(1.08)}
+@media(max-width:767px){.logo-image{width:3.8rem;height:2.9rem;padding:.24rem;border-radius:.85rem}}
+
+/* Identidade consistente no header e no bloco de contato */
+.logo-image{background:#fff;filter:none}
+.logo:hover .logo-image{filter:none}
+.contact-copy h3{display:flex;flex-direction:column;gap:.12em;max-width:12ch;font-size:clamp(3rem,6vw,6.2rem);line-height:.88;letter-spacing:-.035em}
+.contact-copy h3 .headline-main{color:var(--fg)}
+.contact-copy h3 .headline-accent{color:#8eaaff;text-shadow:0 0 1.4em rgba(0,71,247,.22)}
+.contact-visual{min-height:29rem}
+.visual-core{width:min(100%,22rem);height:auto;min-height:15rem;align-items:center;justify-content:center;gap:1.1rem;padding:2rem;border-radius:2rem;border-color:rgba(244,246,251,.22);background:linear-gradient(145deg,rgba(17,28,68,.92),rgba(5,10,28,.92));box-shadow:0 32px 90px rgba(0,0,0,.42),inset 0 1px rgba(255,255,255,.1);transform:rotate(-4deg) scale(.92);opacity:0;filter:blur(8px)}
+.contact-logo{display:block;width:min(100%,17rem);height:9.5rem;padding:.65rem;border-radius:1.25rem;background:#fff;object-fit:contain;box-shadow:0 16px 45px rgba(0,0,0,.22)}
+.core-caption{color:#c8d1e6;font-size:.68rem;font-weight:600;letter-spacing:.19em;text-align:center}
+.contact-action.contact-visible .visual-core{animation:contact-logo-arrive 950ms cubic-bezier(.16,1,.3,1) 100ms both}
+.contact-action.contact-visible .contact-copy>*{animation:contact-copy-arrive 750ms cubic-bezier(.16,1,.3,1) both}
+.contact-action.contact-visible .contact-copy>:nth-child(1){animation-delay:80ms}
+.contact-action.contact-visible .contact-copy>:nth-child(2){animation-delay:180ms}
+.contact-action.contact-visible .contact-copy>:nth-child(3){animation-delay:280ms}
+.contact-action.contact-visible .contact-copy>:nth-child(4){animation-delay:380ms}
+.contact-action.contact-visible .contact-copy>:nth-child(5){animation-delay:480ms}
+@keyframes contact-logo-arrive{0%{opacity:0;filter:blur(8px);transform:translateY(2rem) rotate(-12deg) scale(.72)}70%{opacity:1;filter:blur(0);transform:translateY(-.35rem) rotate(2deg) scale(1.03)}100%{opacity:1;filter:blur(0);transform:translateY(0) rotate(-4deg) scale(1)}}
+@keyframes contact-copy-arrive{from{opacity:0;transform:translateY(1.1rem)}to{opacity:1;transform:translateY(0)}}
+.whatsapp-cta{min-height:4.7rem;padding:.65rem 1.3rem .65rem .65rem;border-radius:1rem;background:linear-gradient(105deg,rgba(37,211,102,.22),rgba(37,211,102,.06));box-shadow:inset 0 1px rgba(255,255,255,.08)}
+.whatsapp-cta:hover{transform:translateY(-5px) scale(1.015);box-shadow:0 16px 42px rgba(37,211,102,.18)}
+.wa-icon{width:3.4rem;height:3.4rem;border-radius:.82rem;box-shadow:0 8px 22px rgba(37,211,102,.24)}
+.wa-arrow{display:grid;place-items:center;width:2rem;height:2rem;border:1px solid rgba(37,211,102,.32);border-radius:50%;transition:transform 300ms var(--ease),background 300ms ease}
+.whatsapp-cta:hover .wa-arrow{transform:translate(3px,-3px);background:rgba(37,211,102,.14)}
+@media(max-width:800px){.contact-visual{min-height:23rem}.visual-core{min-height:13rem}.contact-logo{height:8rem}}
+@media(max-width:480px){.contact-copy h3{font-size:clamp(2.7rem,13vw,4rem)}.contact-visual{min-height:19rem}.visual-core{min-height:11rem;padding:1.25rem}.contact-logo{height:7rem}.core-caption{font-size:.58rem}}
+@media(prefers-reduced-motion:reduce){.contact-action.contact-visible .visual-core,.contact-action.contact-visible .contact-copy>*{animation:none;opacity:1;filter:none;transform:none}}
+/* Contact section: architectural studio board */
+.contact-action{grid-template-columns:minmax(0,1.04fr) minmax(21rem,.96fr);gap:clamp(2rem,5vw,5.5rem);padding:clamp(2.5rem,5.5vw,6rem);border-radius:1.5rem;border-color:rgba(151,174,230,.2);background:linear-gradient(135deg,#0b1432 0%,#070d22 55%,#0a1531 100%);box-shadow:0 35px 110px rgba(0,0,0,.38)}
+.contact-action:before{inset:0;background:linear-gradient(rgba(135,163,224,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(135,163,224,.035) 1px,transparent 1px);background-size:38px 38px;mask-image:linear-gradient(90deg,transparent 22%,#000 100%)}
+.contact-copy{max-width:39rem}
+.contact-kicker{gap:.8rem;color:#aebbd6;font-size:.72rem;letter-spacing:.2em}
+.contact-kicker:before{width:.55rem;height:.55rem;box-shadow:0 0 0 5px rgba(250,72,2,.1),0 0 1.2rem rgba(250,72,2,.65)}
+.contact-copy h3{max-width:10.5ch;margin-top:1.6rem;font-family:var(--d);font-size:clamp(3.2rem,6vw,6.4rem);line-height:.86;letter-spacing:-.025em}
+.contact-copy h3 .headline-main{color:#f3f5fa}
+.contact-copy h3 .headline-accent{max-width:9.8ch;margin-top:.16em;color:#91adf4;text-shadow:0 0 1.5em rgba(0,71,247,.24)}
+.contact-copy>p{max-width:38ch;margin-top:1.6rem;color:#aeb9d0;font-size:1rem;line-height:1.8}
+.contact-visual{min-height:31rem;border-left:1px solid rgba(151,174,230,.16);background:radial-gradient(ellipse at 55% 48%,rgba(0,71,247,.12),transparent 62%)}
+.contact-visual:before{inset:9%;border:1px solid rgba(151,174,230,.14);border-radius:50%;background:radial-gradient(circle,rgba(0,71,247,.17),rgba(0,71,247,.035) 48%,transparent 72%);filter:blur(2px)}
+.contact-visual:after{content:"";position:absolute;inset:12% 7%;border:1px solid rgba(151,174,230,.12);clip-path:polygon(0 0,100% 0,100% 100%,0 100%,0 0,2% 2%,2% 98%,98% 98%,98% 2%,2% 2%);pointer-events:none}
+.visual-orbit{width:19rem;height:10rem;border-color:rgba(115,151,235,.29);box-shadow:0 0 40px rgba(0,71,247,.1),inset 0 0 24px rgba(0,71,247,.05)}
+.orbit-two{width:22rem;height:13rem;border-color:rgba(250,72,2,.22)}
+.visual-core{position:relative;width:min(82%,25rem);min-height:18rem;display:grid;grid-template-rows:auto 1fr auto auto;justify-items:stretch;align-items:center;gap:1rem;padding:1.35rem 1.5rem 1.15rem;border:1px solid rgba(255,255,255,.72);border-radius:.35rem;background:#fff;box-shadow:0 35px 85px rgba(0,0,0,.42),0 0 0 8px rgba(255,255,255,.035);transform:rotate(-3deg) scale(.92);opacity:0;filter:blur(8px)}
+.plate-index,.plate-coordinate{color:#677087;font-size:.58rem;font-weight:600;letter-spacing:.16em}
+.plate-index{display:flex;justify-content:space-between;align-items:center;padding-bottom:.7rem;border-bottom:1px solid #dfe3eb}
+.plate-index i{color:#fa4802;font-style:normal}
+.contact-logo{width:100%;height:10rem;padding:.2rem;border-radius:0;background:#fff;object-fit:contain;box-shadow:none}
+.core-caption{padding-top:.7rem;border-top:1px solid #dfe3eb;color:#25324e;font-size:.58rem;font-weight:700;letter-spacing:.18em;text-align:left}
+.plate-coordinate{position:absolute;right:1.5rem;bottom:1.15rem;font-size:.46rem;letter-spacing:.1em;color:#98a0b1}
+.visual-chip{border-color:rgba(151,174,230,.2);border-radius:2px;background:rgba(6,12,31,.88);font-size:.58rem;letter-spacing:.16em}
+.chip-top{top:12%;right:0}.chip-top b{color:#9bb4f7;font-size:.68rem}
+.chip-bottom{left:0;bottom:12%}.chip-bottom>b{color:#c9d4ed;font-size:.55rem;font-weight:500}
+.visual-spark{font-size:1.2rem}.spark-one{top:13%;left:8%}.spark-two{right:7%;bottom:13%;font-size:1.5rem}
+.contact-number{font-size:.7rem;letter-spacing:.14em}
+.whatsapp-cta{min-height:4.8rem;margin-top:2.2rem;padding:.65rem 1.25rem .65rem .65rem;border:1px solid rgba(37,211,102,.48);border-radius:.65rem;background:linear-gradient(105deg,rgba(37,211,102,.19),rgba(37,211,102,.045));box-shadow:0 14px 40px rgba(0,0,0,.17),inset 0 1px rgba(255,255,255,.08)}
+.whatsapp-cta:hover{transform:translateY(-3px);border-color:#25d366;background:linear-gradient(105deg,rgba(37,211,102,.28),rgba(37,211,102,.08));box-shadow:0 18px 44px rgba(37,211,102,.14)}
+.wa-icon{width:3.45rem;height:3.45rem;border-radius:.45rem}
+.wa-arrow{border-radius:.35rem}
+@media(max-width:800px){.contact-action{grid-template-columns:1fr;gap:1rem}.contact-visual{min-height:27rem;border-left:0;border-top:1px solid rgba(151,174,230,.16)}.visual-core{width:min(82%,25rem);min-height:17rem}.contact-logo{height:9rem}.chip-top{top:9%;right:2%}.chip-bottom{left:2%;bottom:9%}}
+@media(max-width:480px){.contact-action{padding:1.7rem 1.2rem}.contact-copy h3{font-size:clamp(2.9rem,14vw,4.5rem)}.contact-visual{min-height:23rem}.visual-core{width:88%;min-height:15rem;padding:1rem 1rem .9rem}.contact-logo{height:8rem}.plate-coordinate{right:1rem;bottom:.9rem;font-size:.4rem}.core-caption{font-size:.5rem}.visual-chip{padding:.5rem .6rem;font-size:.5rem}}
+/* Contact section: clean brand-first composition */
+#contato>.eyebrow{font-size:.72rem;letter-spacing:.2em}
+#contato>.h{max-width:19ch!important;margin-top:1.25rem;font-size:clamp(3.2rem,6.2vw,6rem)!important;line-height:.92!important;letter-spacing:-.025em}
+#contato>.lead{max-width:40ch!important;margin-top:1rem!important;font-size:1rem;line-height:1.7;color:#aeb9d0}
+.contact-action{grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);grid-template-areas:"brand copy";align-items:center;gap:clamp(2rem,6vw,6rem);padding:clamp(2.5rem,6vw,6.5rem);background:linear-gradient(135deg,#0b1432,#070d22 70%,#0a1531)}
+.contact-visual{grid-area:brand;min-height:0;min-width:0;border:0;background:transparent;overflow:visible}
+.contact-visual:before{inset:2%;opacity:.65}
+.contact-visual:after{display:none}
+.contact-visual .visual-orbit{width:120%;height:58%;border-color:rgba(115,151,235,.2)}
+.contact-visual .orbit-two{width:130%;height:72%;border-color:rgba(250,72,2,.13)}
+.visual-core{width:100%;height:auto;min-height:0;display:block;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;transform:translateY(1.5rem) scale(.96);opacity:0;filter:blur(5px)}
+.contact-logo{display:block;width:100%;max-width:28rem;height:auto;max-height:none;margin:0;padding:0;border:0;border-radius:0;background:transparent;object-fit:contain;box-shadow:none}
+.contact-copy{grid-area:copy;max-width:35rem}
+.contact-kicker{font-size:.68rem;letter-spacing:.18em}
+.contact-copy h3{display:block;max-width:12ch;margin-top:1.35rem;font-size:clamp(2.8rem,5.1vw,5.4rem);line-height:.94;letter-spacing:-.025em}
+.contact-copy h3 .headline-main{color:#f3f5fa}
+.contact-copy h3 .headline-accent{display:none}
+.contact-copy>p{max-width:39ch;margin-top:1.1rem;font-size:1rem;line-height:1.75}
+.contact-number{margin-top:.8rem}
+.contact-action.contact-visible .visual-core{animation:contact-logo-arrive 900ms cubic-bezier(.16,1,.3,1) 100ms both}
+@media(max-width:800px){.contact-action{grid-template-columns:1fr;grid-template-areas:"brand" "copy";gap:2rem}.contact-visual{width:min(100%,28rem);margin-inline:auto;padding:.5rem 1.5rem}.contact-visual .visual-orbit{width:110%;height:80%}.contact-visual .orbit-two{width:120%;height:95%}.contact-copy{max-width:38rem}.contact-copy h3{max-width:14ch}}
+@media(max-width:480px){#contato>.h{font-size:clamp(2.8rem,12vw,4.4rem)!important}.contact-action{padding:1.75rem 1.25rem;gap:1.6rem}.contact-visual{width:100%;padding:.3rem 1rem}.contact-copy h3{font-size:clamp(2.7rem,12vw,4rem)}}
+/* Clean logo presentation on the exact site background */
+.contact-action{background:var(--bg);border-color:rgba(244,246,251,.14);box-shadow:0 26px 80px rgba(0,0,0,.2)}
+.contact-action:before{background:none}
+.contact-visual{background:var(--bg)}
+.contact-visual:before,.contact-visual:after,.contact-visual .visual-orbit,.contact-visual .visual-glow{display:none}
+.visual-core{width:100%;min-height:0;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;transform:translateY(1rem);opacity:0;filter:none}
+.contact-logo{display:block;width:100%;max-width:28rem;height:auto;margin:0;padding:0;border:0;border-radius:1.1rem;background:#fff;object-fit:contain;box-shadow:0 18px 48px rgba(0,0,0,.25);overflow:hidden}
+.contact-action.contact-visible .visual-core{animation:contact-logo-arrive 850ms cubic-bezier(.16,1,.3,1) 100ms both}
+@keyframes contact-logo-arrive{from{opacity:0;transform:translateY(1.3rem) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
+@media(prefers-reduced-motion:reduce){.contact-action.contact-visible .visual-core{animation:none;opacity:1;transform:none}}
+/* Fundo da imagem igual ao fundo do site; sem sombra de contorno */
+.contact-logo{background:var(--bg);border-radius:0;box-shadow:none}
+
+/* Brand lockup beside the contact heading */
+.contact-intro{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(18rem,.8fr);align-items:center;gap:clamp(2rem,6vw,7rem);max-width:82rem;margin:0 auto 4rem}
+.contact-intro-copy{max-width:55rem}
+.contact-intro-logo{justify-self:end;display:block;width:100%;max-width:27rem;height:auto;border-radius:1.15rem;background:#fff;box-shadow:0 20px 55px rgba(0,0,0,.24);object-fit:contain}
+.contact-action{display:block;background:var(--bg);border-color:rgba(244,246,251,.14);box-shadow:0 26px 80px rgba(0,0,0,.2)}
+.contact-action:before{background:none}
+.contact-copy{max-width:54rem;margin:0 auto;text-align:center}
+.contact-copy .contact-kicker{justify-content:center}
+.contact-copy h3{max-width:none;margin:1rem auto 0;font-size:clamp(2rem,4vw,3.6rem);line-height:1}
+.contact-copy>p{max-width:38ch;margin:1rem auto 0}
+.contact-copy .whatsapp-cta{margin-top:1.5rem}
+@media(max-width:800px){.contact-intro{grid-template-columns:1fr;gap:2rem;margin-bottom:3rem}.contact-intro-logo{justify-self:start;width:min(100%,25rem)}.contact-action{padding:2.5rem 1.5rem}}
+@media(max-width:480px){.contact-intro{gap:1.5rem;margin-bottom:2.25rem}.contact-intro-logo{width:min(100%,21rem)}.contact-copy h3{font-size:2.35rem}}
+/* Keep Portuguese descenders and accents clear in the contact heading */
+.contact-intro h2{max-width:19ch!important;font-size:clamp(3.2rem,6.2vw,6rem);line-height:1.12!important;overflow:visible}
+.contact-intro h2 .ln{overflow:visible;padding-bottom:.22em}
+.contact-intro h2 .ln>span{line-height:1.12}
+@media(max-width:480px){.contact-intro h2{font-size:clamp(2.8rem,12vw,4.4rem)}}
+/* Featured project beside the contact call to action */
+.contact-intro{grid-template-columns:minmax(0,1fr) minmax(23rem,.92fr);align-items:center;gap:clamp(3rem,7vw,8rem);margin-bottom:0}
+.contact-intro-copy{max-width:none}
+.contact-copy{max-width:42rem;margin:2rem 0 0;text-align:left}
+.contact-copy .contact-kicker{justify-content:flex-start}
+.contact-copy>p{max-width:38ch;margin:.7rem 0 0}
+.contact-copy .whatsapp-cta{margin-top:1.4rem}
+.project-showcase{position:relative;isolation:isolate;display:block;min-width:0;padding:1.2rem;border:1px solid rgba(151,174,230,.2);border-radius:1rem;overflow:hidden;background:linear-gradient(145deg,#0d1736,#080e22 72%);box-shadow:0 24px 70px rgba(0,0,0,.24);transition:transform 450ms var(--ease),border-color 350ms ease,box-shadow 350ms ease}
+.project-showcase:hover{transform:translateY(-6px);border-color:rgba(106,146,255,.55);box-shadow:0 32px 80px rgba(0,0,0,.34),0 0 35px rgba(0,71,247,.1)}
+.project-card-top{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;color:#aab6d0;font-size:.67rem;font-weight:600;letter-spacing:.18em}
+.project-link-icon{display:grid;place-items:center;width:2rem;height:2rem;border:1px solid rgba(244,246,251,.2);border-radius:50%;color:#9eb5f5;font-size:1rem;transition:transform 300ms var(--ease),background 300ms ease}
+.project-showcase:hover .project-link-icon{transform:translate(2px,-2px);background:rgba(0,71,247,.2)}
+.project-art{position:relative;isolation:isolate;display:grid;place-items:center;min-height:14rem;margin-top:1rem;overflow:hidden;border:1px solid rgba(151,174,230,.12);border-radius:.65rem;background:linear-gradient(140deg,rgba(0,71,247,.12),rgba(5,10,28,.2) 55%,rgba(250,72,2,.08))}
+.project-art:before,.project-art:after{content:"";position:absolute;z-index:-1;inset:13%;border:1px solid rgba(135,163,224,.16);transform:rotate(-12deg);border-radius:50% 50% 43% 57%/54% 42% 58% 46%}
+.project-art:after{inset:21%;transform:rotate(24deg);border-color:rgba(250,72,2,.2)}
+.project-aura{position:absolute;z-index:-1;width:12rem;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(0,71,247,.25),rgba(0,71,247,.05) 52%,transparent 72%);filter:blur(5px)}
+.project-symbol{font-family:var(--d);font-size:clamp(6rem,10vw,9rem);line-height:.85;letter-spacing:-.06em;color:#5f86f7;text-shadow:0 0 2rem rgba(0,71,247,.27)}
+.project-edition{position:absolute;right:1rem;bottom:.85rem;color:#7e8aaa;font-size:.53rem;font-weight:600;letter-spacing:.16em}
+.project-info{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;padding:.95rem .15rem .15rem}
+.project-info h3{font-size:1.3rem;font-weight:600;letter-spacing:-.02em;color:#f2f4fa}
+.project-info p{margin-top:.3rem;color:#aab4cf;font-size:.8rem;line-height:1.5}
+.project-visit{flex-shrink:0;color:#a8bbf4;font-size:.7rem;font-weight:600;letter-spacing:.04em;transition:color 250ms ease}
+.project-showcase:hover .project-visit{color:#fff}
+@media(max-width:900px){.contact-intro{grid-template-columns:1fr;gap:2.5rem}.contact-intro-copy{max-width:48rem}.project-showcase{width:min(100%,38rem)}}
+@media(max-width:480px){.contact-intro{gap:2rem}.project-showcase{padding:.85rem}.project-art{min-height:11.5rem}.project-symbol{font-size:6rem}.project-info{align-items:flex-start;flex-direction:column;gap:.6rem}.project-visit{font-size:.75rem}}
+/* Live preview for Corpus Mysterium */
+.project-showcase{cursor:default}
+.project-showcase:hover{transform:translateY(-4px)}
+.project-preview{position:relative;isolation:isolate;aspect-ratio:16/10;min-height:14rem;margin-top:1rem;overflow:hidden;border:1px solid rgba(151,174,230,.16);border-radius:.65rem;background:#080d1d}
+.project-preview iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#080d1d;pointer-events:none}
+.project-preview-link{position:absolute;z-index:1;inset:0;display:block}
+.project-preview-label{position:absolute;z-index:2;right:.75rem;bottom:.75rem;padding:.55rem .7rem;border:1px solid rgba(244,246,251,.18);border-radius:.35rem;background:rgba(5,10,28,.88);color:#f3f5fa;font-size:.58rem;font-weight:600;letter-spacing:.12em;pointer-events:none;transition:background 250ms ease}
+.project-showcase:hover .project-preview-label{background:rgba(0,71,247,.85)}
+.project-showcase .project-info{align-items:center}
+.project-showcase .project-visit{display:inline-flex;align-items:center;min-height:2.4rem;padding:.55rem .8rem;border:1px solid rgba(151,174,230,.22);border-radius:.4rem}
+.project-showcase:hover .project-visit{border-color:rgba(151,174,230,.5)}
+@media(max-width:480px){.project-preview{min-height:12rem}}
