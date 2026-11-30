@@ -431,3 +431,21 @@ footer.ct{padding:var(--section) var(--gutter) 0}
 .project-showcase .project-visit{display:inline-flex;align-items:center;min-height:2.4rem;padding:.55rem .8rem;border:1px solid rgba(151,174,230,.22);border-radius:.4rem}
 .project-showcase:hover .project-visit{border-color:rgba(151,174,230,.5)}
 @media(max-width:480px){.project-preview{min-height:12rem}}
+/* Larger project feature and clearer WhatsApp action */
+.contact-intro{grid-template-columns:minmax(0,.9fr) minmax(25rem,1.1fr);gap:clamp(2.5rem,5vw,5.5rem)}
+.project-showcase{padding:1.35rem;border-color:rgba(127,158,238,.28);background:linear-gradient(145deg,#101d43,#080e22 72%);box-shadow:0 28px 78px rgba(0,0,0,.3),0 0 38px rgba(0,71,247,.07)}
+.project-showcase:hover{border-color:rgba(127,158,238,.62);box-shadow:0 34px 90px rgba(0,0,0,.38),0 0 48px rgba(0,71,247,.13)}
+.project-preview{aspect-ratio:1.32;min-height:21rem;margin-top:1.1rem;border-color:rgba(165,187,244,.22);border-radius:.8rem;box-shadow:inset 0 0 35px rgba(0,0,0,.16)}
+.project-preview-label{right:1rem;bottom:1rem;padding:.65rem .85rem;border-radius:.45rem;font-size:.62rem;letter-spacing:.14em;box-shadow:0 8px 24px rgba(0,0,0,.28)}
+.project-info{padding:1.15rem .2rem .2rem}
+.project-info h3{font-size:1.5rem}
+.project-info p{font-size:.85rem}
+.project-showcase .project-visit{min-height:2.7rem;padding:.65rem .95rem}
+.whatsapp-cta{min-height:5rem;margin-top:1.5rem;padding:.7rem 1.35rem .7rem .7rem;gap:1rem;border:1px solid rgba(37,211,102,.62);border-radius:.85rem;background:linear-gradient(110deg,rgba(37,211,102,.24),rgba(37,211,102,.08));box-shadow:0 12px 32px rgba(37,211,102,.12),inset 0 1px rgba(255,255,255,.1);transition:transform 300ms var(--ease),border-color 300ms ease,background 300ms ease,box-shadow 300ms ease}
+.whatsapp-cta:hover{transform:translateY(-4px);border-color:#25d366;background:linear-gradient(110deg,rgba(37,211,102,.32),rgba(37,211,102,.12));box-shadow:0 18px 42px rgba(37,211,102,.2),inset 0 1px rgba(255,255,255,.14)}
+.wa-icon{width:3.6rem;height:3.6rem;border-radius:.62rem;box-shadow:0 8px 24px rgba(37,211,102,.3)}
+.whatsapp-cta>span:nth-child(2){font-size:1.02rem;letter-spacing:.005em}
+.whatsapp-cta small{color:#c3d0d0;font-size:.76rem}
+.wa-arrow{width:2.2rem;height:2.2rem}
+@media(max-width:900px){.contact-intro{grid-template-columns:1fr;gap:2.5rem}.project-showcase{width:min(100%,42rem)}}
+@media(max-width:480px){.project-showcase{padding:.95rem}.project-preview{aspect-ratio:1.25;min-height:18rem}.project-info h3{font-size:1.3rem}.whatsapp-cta{width:100%;gap:.75rem;padding-right:.85rem}.wa-arrow{margin-left:auto}}
