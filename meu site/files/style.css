@@ -462,3 +462,26 @@ footer.ct{padding:var(--section) var(--gutter) 0}
 .fbar .rt{color:#aab6d0}
 @media(max-width:1023px){.fbar{padding:2.5rem var(--gutter)}.fbar:before{left:var(--gutter);right:var(--gutter)}}
 @media(max-width:900px){.project-showcase{left:0}}
+/* Privacy page */
+.privacy-page{min-height:100vh;background:var(--bg)}
+.privacy-page header{position:absolute}
+.privacy-page .top{pointer-events:auto}
+.privacy-back{display:inline-flex;align-items:center;gap:.55rem;color:#d9e2f5;font-size:.75rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+.privacy-back span{color:var(--orange);font-size:1rem}
+.privacy-main{width:100%;padding:10rem var(--gutter) 6rem;overflow:visible}
+.privacy-document{max-width:58rem;margin:0 auto}
+.privacy-document>.eyebrow{margin-bottom:1.25rem}
+.privacy-document h1{max-width:12ch;font-family:var(--d);font-size:clamp(3.6rem,8vw,7rem);font-weight:400;line-height:.95;letter-spacing:-.02em;text-transform:uppercase}
+.privacy-updated{margin-top:1.5rem;color:#aeb9d0;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase}
+.privacy-intro{max-width:58ch;margin-top:2.25rem;padding:1.5rem;border-left:2px solid var(--orange);background:linear-gradient(100deg,rgba(0,71,247,.13),rgba(16,26,66,.2));color:#e1e7f3;font-size:1.12rem;line-height:1.8}
+.privacy-document section{margin-top:3rem;padding-top:2rem;border-top:1px solid rgba(244,246,251,.14)}
+.privacy-document h2{margin-bottom:1rem;color:#f4f6fb;font-size:1.35rem;font-weight:600;letter-spacing:-.02em}
+.privacy-document p,.privacy-document li{max-width:72ch;color:#b9c4dc;font-size:.98rem;line-height:1.85}
+.privacy-document p+p{margin-top:1rem}
+.privacy-document ul{display:grid;gap:.65rem;margin:1rem 0 0;padding-left:1.35rem}
+.privacy-document li::marker{color:var(--orange)}
+.privacy-document strong{color:#eef2fb;font-weight:600}
+.privacy-document a:not(.logo){color:#a9c0ff;text-decoration:underline;text-decoration-color:rgba(169,192,255,.45);text-underline-offset:.2em}
+.privacy-document a:hover{color:#fff}
+.privacy-legal-note{margin-top:3rem;padding:1rem 1.2rem;border:1px solid rgba(244,246,251,.12);border-radius:.5rem;color:#8995b2;font-size:.78rem;line-height:1.7}
+@media(max-width:640px){.privacy-main{padding-top:8rem}.privacy-document h1{font-size:clamp(3rem,13vw,5rem)}.privacy-intro{padding:1.1rem;font-size:1rem}.privacy-document p,.privacy-document li{font-size:.93rem}.privacy-document section{margin-top:2.5rem;padding-top:1.5rem}}
